@@ -1,0 +1,6 @@
+nr theni 12 1
+southside chennai 12 1
+northside chennai 12 1
+eastnorth chennai 12 1
+westsouth chennai 12 1
+chrompet chrompet 10 2

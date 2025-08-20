@@ -1,0 +1,8 @@
+1 RAM CEO 120000.00 theni
+2 arun manager 100000.00 southside
+3 prasanth manager 100000.00 eastnorth
+4 divakar manager 100000.00 westsouth
+5 RAMANAN CEO 120000.00 westsouth
+6 Dharaneesh Manager 100000.00 westsouth
+7 vishva hr 100000.00 chromphet
+8 ajay hr 1000000.00 chromphet'

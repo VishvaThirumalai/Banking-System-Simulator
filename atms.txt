@@ -1,0 +1,4 @@
+westsouth 1000000
+theni 1000000
+uppukkottai 10000
+chormpet 100000

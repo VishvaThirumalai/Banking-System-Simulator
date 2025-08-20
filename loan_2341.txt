@@ -1,0 +1,12 @@
+2
+Loan ID: 2341
+Account Number: 406052365
+Loan Amount: 236530
+Loan Type: Car
+Interest Rate: 6.5%
+Term:3
+Start Date: Thu May 30 11:57:02 2024
+
+Status: active
+0,236530,Thu May 30 11:57:02 2024
+15374.5,221156,2024-05-30 12:04:46

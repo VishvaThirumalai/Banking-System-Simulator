@@ -1,0 +1,13 @@
+3
+Loan ID: 6056
+Account Number: 1853987903
+Loan Amount: 400000
+Loan Type: Educational
+Interest Rate: 5%
+Term:4
+Start Date: Thu May 30 21:29:00 2024
+
+Status: active
+0,400000Thu May 30 21:29:00 2024
+1000.00,399000.00,2024-12-18 13:06:20
+1000.00,399000.00,2025-01-08 10:41:14
